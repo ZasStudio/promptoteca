@@ -1,0 +1,35 @@
+name: 💡 Proponer una entrada
+description: Sugiere un estilo, plano o esquema de luz para la biblioteca (puedes hacerlo tú o dejarlo para otra persona).
+title: "[Entrada] "
+labels: ["nueva entrada"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Estilo
+        - Plano / ángulo
+        - Iluminación
+    validations:
+      required: true
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre
+      placeholder: "Ej. Luz de vela cálida"
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: ¿Para qué sirve?
+      description: Qué tipo de pieza y qué sensación logra.
+    validations:
+      required: true
+  - type: checkboxes
+    id: quien
+    attributes:
+      label: ¿Quién la hace?
+      options:
+        - label: Yo quiero hacer el Pull Request

@@ -1,0 +1,26 @@
+name: 🐛 Un fragmento no funciona
+description: Reporta una entrada o skill que da malos resultados en algún motor.
+title: "[No funciona] "
+labels: ["revisar"]
+body:
+  - type: input
+    id: archivo
+    attributes:
+      label: Archivo
+      placeholder: "biblioteca/estilos/neon-nocturno.md"
+    validations:
+      required: true
+  - type: input
+    id: motor
+    attributes:
+      label: Motor y versión
+      placeholder: "Kling 3.0, Nano Banana Pro..."
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué pasó?
+      description: Prompt completo que usaste y qué salió mal. Puedes adjuntar la imagen si es tuya.
+    validations:
+      required: true

@@ -1,5 +1,7 @@
 # Promptoteca 🎬
 
+[English](README.en.md)
+
 **La biblioteca abierta de prompts y skills de IA para diseñadores y creativos, en español.**
 
 Fragmentos de prompt probados (estilos, planos de cámara, iluminación) y skills de Claude que convierten una idea o un brief de cliente en prompts de imagen y video de nivel publicitario: para Nano Banana, GPT Image, Seedance, Kling, Veo y cualquier motor que venga.
